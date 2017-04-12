@@ -12,8 +12,8 @@ The text below can be selected and copied as-is:
 
     ## Problem/Motivation
 
-    Composer allows declaring [the type of a package][composer-package-type]. If no 
-    type is declared, the defaults is "library".
+    Composer allows declaring [the type of a package][composer-package-type]. When no 
+    type is declared, the default is "library".
 
     There are various [composer plugins][composer-plugin] that can install custom
     PHP CodeSniffer standards:
