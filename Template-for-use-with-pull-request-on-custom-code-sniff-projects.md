@@ -2,9 +2,9 @@
 
 To gain more widespread support for PHPCodeSniffer installers (not just this project) it is important that maintainers of custom codesniffs adapt using the `"type" : "phpcodesniffer-standard"` in their project's `composer.json`.
 
-Opening a pull-request for such a change is trivial. Finding the right words to explain the rationale behind a PR can be more daunting.
+Opening an issue (or even better: a pull-request) for such a change is trivial. Finding the right words to explain the rationale can be more daunting.
 
-Below is a template that can be use ad-verbatim to accompany any PR that add `"type" : "phpcodesniffer-standard"` to a projects composer file.
+Below is a template that can be use ad-verbatim to accompany any issue or pull-request to add `"type" : "phpcodesniffer-standard"` to a projects composer file.
 
 ## The template
 
@@ -24,6 +24,8 @@ The text below can be selected and copied as-is:
 
     For these installers to work, the package type needs to be set to "phpcodesniffer-standard".
 
+    There are also [a lot of packages][phpcodesniffer-packages] that adhere to this type.
+
     ## Proposed changes
 
     Adding the following line to the `composer.json` will make it possible for such packages to install this custom sniff using composer:
@@ -32,10 +34,11 @@ The text below can be selected and copied as-is:
         "type" : "phpcodesniffer-standard"
     ```
 
-    This will in _no way_ change the existing behaviour of this package for user that do not include one of the packages mentioned above in their projects `composer.json`.
+    This will in _no way_ change the existing behaviour of this package for users that do not include one of the packages mentioned above in their projects `composer.json`.
 
     [composer-package-type]: https://getcomposer.org/doc/04-schema.md#type
     [composer-plugin]: https://getcomposer.org/doc/articles/plugins.md
+    [phpcodesniffer-packages]: https://github.com/search?p=2&q=filename%3Acomposer.json+type+phpcodesniffer+standard&type=Code&utf8=%E2%9C%93
 
 ## Rendering example
 
@@ -57,6 +60,8 @@ PHP CodeSniffer standards:
 
 For these installers to work, the package type needs to be set to "phpcodesniffer-standard".
 
+There are also [a lot of packages][phpcodesniffer-packages] that adhere to this type.
+
 ## Proposed changes
 
 Adding the following line to the `composer.json` will make it possible for such packages to install this custom sniff using composer:
@@ -65,10 +70,11 @@ Adding the following line to the `composer.json` will make it possible for such 
     "type" : "phpcodesniffer-standard"
 ```
 
-This will in _no way_ change the existing behaviour of this package for user that do not include one of the packages mentioned above in their projects `composer.json`.
+This will in _no way_ change the existing behaviour of this package for users that do not include one of the packages mentioned above in their projects `composer.json`.
 
 [composer-package-type]: https://getcomposer.org/doc/04-schema.md#type
 [composer-plugin]: https://getcomposer.org/doc/articles/plugins.md
+    [phpcodesniffer-packages]: https://github.com/search?p=2&q=filename%3Acomposer.json+type+phpcodesniffer+standard&type=Code&utf8=%E2%9C%93
 </kbd>
 
 ## Copyright of this template
