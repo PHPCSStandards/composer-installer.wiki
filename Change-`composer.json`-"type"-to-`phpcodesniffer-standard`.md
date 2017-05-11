@@ -8,7 +8,7 @@ PHP CodeSniffer standards:
 
 - https://github.com/higidi/composer-phpcodesniffer-standards-plugin
 - https://github.com/DealerDirect/phpcodesniffer-composer-installer
-- https://github.com/SimplyAdmire/ComposerPlugins
+- <del>https://github.com/SimplyAdmire/ComposerPlugins</del> (marked as "abandoned" in Packagist).
 
 For these installers to work, the package type needs to be set to "phpcodesniffer-standard".
 
