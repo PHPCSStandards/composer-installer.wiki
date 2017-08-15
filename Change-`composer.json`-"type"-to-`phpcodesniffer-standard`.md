@@ -16,7 +16,7 @@ There are also [a lot of packages][phpcodesniffer-packages] that adhere to this 
 
 ## Proposed changes
 
-Adding the following line to the `composer.json` will make it possible for such packages to install this custom sniff using composer:
+Adding the following line to the `composer.json` will make it possible for such packages to install this custom code-standard using composer:
 
 ```json
     "type" : "phpcodesniffer-standard"
