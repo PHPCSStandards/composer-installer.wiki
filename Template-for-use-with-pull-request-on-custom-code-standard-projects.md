@@ -1,6 +1,6 @@
 ## Introduction
 
-To gain more widespread support for PHPCodeSniffer installers (not just this project) it is important that maintainers of custom codesniffs adapt using the `"type" : "phpcodesniffer-standard"` in their project's `composer.json`.
+To gain more widespread support for PHPCodeSniffer installers (not just this project) it is important that maintainers of custom code-standard adapt using the `"type" : "phpcodesniffer-standard"` in their project's `composer.json`.
 
 Opening an issue (or even better: a pull-request) for such a change is trivial. Finding the right words to explain the rationale can be more daunting.
 
@@ -28,7 +28,7 @@ The text below can be selected and copied as-is:
 
     ## Proposed changes
 
-    Adding the following line to the `composer.json` will make it possible for such packages to install this custom sniff using composer:
+    Adding the following line to the `composer.json` will make it possible for such packages to install this custom code-standard using composer:
 
     ```json
         "type" : "phpcodesniffer-standard"
@@ -64,7 +64,7 @@ There are also [a lot of packages][phpcodesniffer-packages] that adhere to this 
 
 ## Proposed changes
 
-Adding the following line to the `composer.json` will make it possible for such packages to install this custom sniff using composer:
+Adding the following line to the `composer.json` will make it possible for such packages to install this custom code-standard using composer:
 
 ```json
     "type" : "phpcodesniffer-standard"
@@ -74,7 +74,7 @@ This will in _no way_ change the existing behaviour of this package for users th
 
 [composer-package-type]: https://getcomposer.org/doc/04-schema.md#type
 [composer-plugin]: https://getcomposer.org/doc/articles/plugins.md
-    [phpcodesniffer-packages]: https://github.com/search?p=2&q=filename%3Acomposer.json+type+phpcodesniffer+standard&type=Code&utf8=%E2%9C%93
+[phpcodesniffer-packages]: https://github.com/search?p=2&q=filename%3Acomposer.json+type+phpcodesniffer+standard&type=Code&utf8=%E2%9C%93
 </kbd>
 
 ## Copyright of this template
@@ -90,5 +90,5 @@ This will in _no way_ change the existing behaviour of this package for users th
      href="http://dealerdirect.io">
     <span property="dct:title">Dealerdirect</span></a>
   has waived all copyright and related or neighboring rights to this
-  "<span property="dct:title">Template for use with pull-request on custom code-sniff projects</span>".
+  "<span property="dct:title">Template for use with pull-request on custom PHPCodesniffer code-standard projects</span>".
 </p>
