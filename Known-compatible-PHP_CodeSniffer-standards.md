@@ -1,7 +1,6 @@
 This page serves a resource to find PHP_CodeSniffer standards that are (known to be) compatible with this library.
 
 - [CakePHP coding standards](https://github.com/cakephp/cakephp-codesniffer)
-- [CodeIgniter 4 coding standard](https://packagist.org/packages/codeigniter4/codeigniter4-standard)
 - [Cognitive Complexity](https://github.com/Rarst/phpcs-cognitive-complexity)
 - [Doctrine coding standard](https://github.com/doctrine/coding-standard)
 - [Drupal Coder](https://git.drupalcode.org/project/coder.git)
