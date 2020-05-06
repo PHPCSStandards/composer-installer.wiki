@@ -6,7 +6,7 @@ type is declared, the default is "library".
 There are various [composer plugins][composer-plugin] that can install custom
 PHP CodeSniffer standards:
 
-- https://github.com/higidi/composer-phpcodesniffer-standards-plugin
+- <del>https://github.com/higidi/composer-phpcodesniffer-standards-plugin</del> (marked as "abandoned" in Packagist).
 - https://github.com/DealerDirect/phpcodesniffer-composer-installer
 - <del>https://github.com/SimplyAdmire/ComposerPlugins</del> (marked as "abandoned" in Packagist).
 
