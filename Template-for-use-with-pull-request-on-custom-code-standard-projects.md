@@ -4,7 +4,7 @@ To gain more widespread support for PHPCodeSniffer installers (not just this pro
 
 Opening an issue (or even better: a pull-request) for such a change is trivial. Finding the right words to explain the rationale can be more daunting.
 
-Below is a template that can be use ad-verbatim to accompany any issue or pull-request to add `"type" : "phpcodesniffer-standard"` to a projects composer file.
+Below is a template that can be use ad-verbatim to accompany any issue or pull-request to add (or change) the `"type" : "phpcodesniffer-standard"` in a project's composer file.
 
 ## The template
 
@@ -12,19 +12,15 @@ The text below can be selected and copied as-is:
 
     ## Problem/Motivation
 
-    Composer allows declaring [the type of a package][composer-package-type]. When no 
-    type is declared, the default is "library".
+    Composer allows declaring [a package's type][composer-package-type]. When no type is declared, the default is "library".
 
-    There are various [composer plugins][composer-plugin] that can install custom
-    PHP CodeSniffer standards:
+    There is a [composer plugins][composer-plugin] that can install custom PHP CodeSniffer standards: https://github.com/PHPCSStandards/PHP_CodeSniffer
 
-    - https://github.com/higidi/composer-phpcodesniffer-standards-plugin
-    - https://github.com/DealerDirect/phpcodesniffer-composer-installer
-    - https://github.com/SimplyAdmire/ComposerPlugins
+    This plugin is part of [PHPCSStandards][php-cs-standards], which is the new official home of [PHP_CodeSniffer][php-codesniffer]
 
-    For these installers to work, the package type needs to be set to "phpcodesniffer-standard".
+    For this installer to work, the package type needs to be set to `phpcodesniffer-standard`.
 
-    There are also [a lot of packages][phpcodesniffer-packages] that adhere to this type.
+    There are already [a lot of packages][phpcodesniffer-packages] that adhere to this type.
 
     ## Proposed changes
 
@@ -34,11 +30,13 @@ The text below can be selected and copied as-is:
         "type" : "phpcodesniffer-standard"
     ```
 
-    This will in _no way_ change the existing behaviour of this package for users that do not include one of the packages mentioned above in their projects `composer.json`.
+    This will in _no way_ change the existing behavior of this package for users that do not include the package mentioned above in their projects `composer.json`.
 
     [composer-package-type]: https://getcomposer.org/doc/04-schema.md#type
     [composer-plugin]: https://getcomposer.org/doc/articles/plugins.md
     [phpcodesniffer-packages]: https://github.com/search?p=2&q=filename%3Acomposer.json+type+phpcodesniffer+standard&type=Code&utf8=%E2%9C%93
+    [php-cs-standards]: https://github.com/PHPCSStandards/
+    [php-codesniffer]: https://github.com/PHPCSStandards/PHP_CodeSniffer
 
 ## Rendering example
 
@@ -48,19 +46,15 @@ The template above will render (more or less) like this:
 
 ## Problem/Motivation
 
-Composer allows declaring [the type of a package][composer-package-type]. If no 
-type is declared, the defaults is "library".
+Composer allows declaring [a package's type][composer-package-type]. When no type is declared, the default is "library".
 
-There are various [composer plugins][composer-plugin] that can install custom
-PHP CodeSniffer standards:
+There is a [composer plugins][composer-plugin] that can install custom PHP CodeSniffer standards: https://github.com/PHPCSStandards/PHP_CodeSniffer
 
-- https://github.com/higidi/composer-phpcodesniffer-standards-plugin
-- https://github.com/DealerDirect/phpcodesniffer-composer-installer
-- https://github.com/SimplyAdmire/ComposerPlugins
+This plugin is part of [PHPCSStandards][php-cs-standards], which is the new official home of [PHP_CodeSniffer][php-codesniffer]
 
-For these installers to work, the package type needs to be set to "phpcodesniffer-standard".
+For this installer to work, the package type needs to be set to `phpcodesniffer-standard`.
 
-There are also [a lot of packages][phpcodesniffer-packages] that adhere to this type.
+There are already [a lot of packages][phpcodesniffer-packages] that adhere to this type.
 
 ## Proposed changes
 
@@ -70,11 +64,14 @@ Adding the following line to the `composer.json` will make it possible for such 
     "type" : "phpcodesniffer-standard"
 ```
 
-This will in _no way_ change the existing behaviour of this package for users that do not include one of the packages mentioned above in their projects `composer.json`.
+This will in _no way_ change the existing behavior of this package for users that do not include the package mentioned above in their projects `composer.json`.
 
 [composer-package-type]: https://getcomposer.org/doc/04-schema.md#type
 [composer-plugin]: https://getcomposer.org/doc/articles/plugins.md
 [phpcodesniffer-packages]: https://github.com/search?p=2&q=filename%3Acomposer.json+type+phpcodesniffer+standard&type=Code&utf8=%E2%9C%93
+[php-cs-standards]: https://github.com/PHPCSStandards/
+[php-codesniffer]: https://github.com/PHPCSStandards/PHP_CodeSniffer
+
 </kbd>
 
 ## Copyright of this template
